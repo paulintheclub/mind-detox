@@ -39,10 +39,10 @@ export function GrowthChart() {
             color: "rgb(239 68 68)", // red-500
           },
         }}
-        className="h-[200px] w-full"
+        className="h-[200px] w-full "
       >
         <ResponsiveContainer width="100%" height="100%">
-          <LineChart data={data} margin={{ top: 20, right: 20, left: 20, bottom: 20 }}>
+          <LineChart data={data} margin={{ top: 20, right: 20, left: -20, bottom: 20 }}>
             <XAxis dataKey="day" axisLine={false} tickLine={false} tick={{ fontSize: 12, fill: "rgb(120 113 108)" }} />
             <YAxis
               axisLine={false}

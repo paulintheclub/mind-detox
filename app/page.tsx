@@ -337,7 +337,7 @@ export default function MindDetoxLanding() {
           <div className="grid lg:grid-cols-1 gap-8 mb-12 ">
             {/* Growth Chart */}
             <Card className="border-0 shadow-lg bg-white/80 backdrop-blur-sm ">
-              <CardContent className="p-4 lg:p-8">
+              <CardContent className="p-2 lg:p-8">
                 <GrowthChart />
               </CardContent>
             </Card>
