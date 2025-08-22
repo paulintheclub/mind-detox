@@ -6,8 +6,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { Menu, X, Brain, Heart, Moon, Leaf, Zap, CheckCircle, Star, Gift, Timer } from "lucide-react"
 import Image from "next/image"
-import { HorizontalProgress } from "../components/horizontal-progress"
-import { GrowthChart } from "../components/growth-chart"
+import { HorizontalProgress } from "@/components/horizontal-progress"
+import { GrowthChart } from "@/components/growth-chart"
+import { Sparkles } from 'lucide-react';
 
 export default function MindDetoxLanding() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
@@ -125,7 +126,7 @@ export default function MindDetoxLanding() {
             <div className="space-y-8">
               <div className="space-y-4">
                 <Badge className="bg-emerald-100 text-emerald-700 hover:bg-emerald-100">
-                  ✨ Transformujte svoju myseľ za 14 dní
+                  <Sparkles/> Transformujte svoju myseľ za 14 dní
                 </Badge>
                 <h1 className="text-4xl md:text-6xl font-bold text-stone-800 leading-tight">
                   Nájdite vnútorný pokoj len za <span className="text-emerald-600">14 dní</span>
