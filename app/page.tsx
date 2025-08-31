@@ -623,7 +623,7 @@ export default function MindDetoxLanding() {
             </p>
           </div>
           <div className="border-t border-stone-700 mt-8 pt-8 text-center text-stone-400">
-            <p>&copy; {new Date().getFullYear()} Mind Detox. Všetky práva vyhradené. Vytvorené spoločnosťou Futurio.</p>
+            <p>&copy; {new Date().getFullYear()} Mind Detox. Všetky práva vyhradené. Vytvorené spoločnosťou PawLynx.</p>
           </div>
         </div>
       </footer>
